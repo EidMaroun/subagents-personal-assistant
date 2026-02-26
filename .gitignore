@@ -1,3 +1,9 @@
 token.json
 credentials.json
 .env
+calendar_token.json
+gmail_token.json
+.vscode/
+__pycache__/
+*.pyc
+*.zip
